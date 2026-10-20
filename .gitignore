@@ -1,0 +1,4 @@
+node_modules/
+.render/
+clips/
+.DS_Store
