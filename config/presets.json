@@ -1,0 +1,27 @@
+{
+  "Fine rings": {},
+  "Blue squares": {
+    "spacing": 11,
+    "dotSize": 0.56,
+    "shape": "square",
+    "contrast": 0.83,
+    "threshold": 0.79,
+    "response": 0.06,
+    "uppercase": true,
+    "wordScale": 1,
+    "lineHeight": 0.8,
+    "wordOpacity": 0.2,
+    "mouseRadius": 136,
+    "mouseForce": 1.4,
+    "sound": true,
+    "sensitivity": 0.63
+  },
+  "ASCII": {
+    "shape": "ascii",
+    "spacing": 12,
+    "dotSize": 0.62,
+    "contrast": 0.9,
+    "threshold": 0.7,
+    "response": 0.25
+  }
+}

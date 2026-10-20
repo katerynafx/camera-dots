@@ -1,4 +1,8 @@
+# dependencies and build output
 node_modules/
-.render/
+dist/
+
+# local-only files (source footage, render frames)
 clips/
+.render/
 .DS_Store
