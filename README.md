@@ -12,10 +12,10 @@ Requires Node 20+ and a webcam.
 
 ```bash
 npm install
-npm run dev        # http://localhost:5173
+npm run dev        # http://localhost:5174 (particle-blob uses 5173)
 ```
 
-Allow camera access, then click anywhere to start the sound. The camera only works on `localhost` or HTTPS. To try it with a video file instead of the camera, put it in `clips/` and open `http://localhost:5173/?src=/clips/me.mp4`.
+Allow camera access, then click anywhere to start the sound. The camera only works on `localhost` or HTTPS. To try it with a video file instead of the camera, put it in `clips/` and open `http://localhost:5174/?src=/clips/me.mp4`.
 
 | Command                 | What it does                                                  |
 | ----------------------- | ------------------------------------------------------------- |
